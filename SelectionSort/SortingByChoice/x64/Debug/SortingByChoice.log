@@ -1,0 +1,5 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (SortingByChoice.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  main.cpp
+  sort.cpp
+  Создание кода...
+  SortingByChoice.vcxproj -> C:\Users\пользователь\Desktop\A&P\SortingByChoice\x64\Debug\SelectionSort.exe
